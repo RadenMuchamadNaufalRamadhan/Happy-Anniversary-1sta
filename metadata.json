@@ -1,0 +1,6 @@
+{
+  "name": "Buket Bunga 3D ASCII",
+  "description": "Animasi buket bunga 3D interaktif dengan lili merah muda, mawar, kertas pembungkus, pita, dan kupu-kupu biru yang dirender sebagai karakter ASCII berwarna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
